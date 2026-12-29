@@ -5,7 +5,6 @@ import prettierConfig from 'eslint-config-prettier';
 import prettierPlugin from 'eslint-plugin-prettier';
 import { defineConfig } from 'eslint/config';
 
-/** @type {import('eslint').Linter.defineConfig[]} */
 export default defineConfig([
   {
     ignores: ['node_modules', 'dist', 'build', 'coverage', '.jest-cache'],
@@ -15,6 +14,7 @@ export default defineConfig([
     plugins: { js },
     extends: ['js/recommended'],
     languageOptions: {
+      ecmaVersion: 'latest',
       globals: {
         ...globals.node,
         ...globals.browser,

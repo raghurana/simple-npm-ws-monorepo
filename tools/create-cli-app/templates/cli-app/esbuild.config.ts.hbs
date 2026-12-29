@@ -1,10 +1,9 @@
 import { chmod } from 'node:fs/promises';
-import { dirname, resolve } from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { resolve } from 'node:path';
 import { build } from 'esbuild';
 import { aliasPath } from 'esbuild-plugin-alias-path';
 
-const appRoot = dirname(fileURLToPath(import.meta.url));
+const appRoot = import.meta.dirname;
 const outfile = resolve(appRoot, 'dist/index.js');
 
 await build({
@@ -13,7 +12,7 @@ await build({
   bundle: true,
   platform: 'node',
   format: 'esm',
-  target: 'node20',
+  target: 'node22',
   sourcemap: true,
   minify: true,
   legalComments: 'none',

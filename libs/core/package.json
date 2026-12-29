@@ -3,6 +3,9 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
   "scripts": {
     "clean": "shx rm -rf auto-type-defs coverage node_modules dist",
     "test": "vitest run --config ../../vitest.config.ts --silent"

@@ -1,12 +1,10 @@
-import { fileURLToPath } from 'node:url';
+import { resolve } from 'node:path';
 import { defineConfig } from 'vitest/config';
-
-const repoRoot = fileURLToPath(new URL('.', import.meta.url));
 
 export default defineConfig({
   resolve: {
     alias: {
-      '@core': `${repoRoot}libs/core/src/index.ts`,
+      '@core': resolve(import.meta.dirname, 'libs/core/src/index.ts'),
     },
   },
   test: {

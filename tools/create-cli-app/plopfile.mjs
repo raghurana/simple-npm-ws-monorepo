@@ -1,9 +1,7 @@
 import { existsSync, rmSync } from 'node:fs';
-import { dirname, resolve } from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { resolve } from 'node:path';
 
-const toolRoot = dirname(fileURLToPath(import.meta.url));
-const repoRoot = resolve(toolRoot, '../..');
+const repoRoot = resolve(import.meta.dirname, '../..');
 
 const normalizeAppName = (value) =>
   String(value)
