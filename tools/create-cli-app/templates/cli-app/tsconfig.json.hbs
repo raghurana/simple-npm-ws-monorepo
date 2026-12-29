@@ -1,14 +1,13 @@
 {
   "extends": "../../tsconfig.base.json",
-  "exclude": ["jest.config.*"],
-  "references": [{ "path": "../../libs/shared" }],
+  "references": [{ "path": "../../libs/core" }],
   "compilerOptions": {
     "rootDir": ".",
     "outDir": "dist",
     "tsBuildInfoFile": "dist/build.tsbuildinfo",
     "noEmit": true,
     "paths": {
-      "@shared": ["../../libs/shared/src/index.ts"]
+      "@core": ["../../libs/core/src/index.ts"]
     }
   }
 }

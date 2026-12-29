@@ -25,7 +25,7 @@ export default function configurePlop(plop) {
   });
 
   plop.setGenerator('cli-app', {
-    description: 'Provision a TypeScript CLI app under apps/* wired to libs/shared.',
+    description: 'Provision a TypeScript CLI app under apps/* wired to libs/core.',
     prompts: [
       {
         type: 'input',
@@ -59,11 +59,6 @@ export default function configurePlop(plop) {
         type: 'add',
         path: resolve(repoRoot, 'apps/{{appName name}}/tsconfig.json'),
         templateFile: 'templates/cli-app/tsconfig.json.hbs',
-      },
-      {
-        type: 'add',
-        path: resolve(repoRoot, 'apps/{{appName name}}/jest.config.mjs'),
-        templateFile: 'templates/cli-app/jest.config.mjs.hbs',
       },
       {
         type: 'add',

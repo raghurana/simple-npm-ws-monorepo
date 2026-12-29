@@ -1,7 +1,8 @@
 import { run } from '../../src/index.ts';
+import { describe, expect, test } from 'vitest';
 
 describe('{{appName name}} CLI', () => {
-  test('uses libs/shared through the @shared alias', () => {
+  test('uses libs/core through the @core alias', () => {
     expect(run('CLI')).toBe('Hello, CLI!');
   });
 });

@@ -21,8 +21,8 @@ await build({
   plugins: [
     aliasPath({
       alias: {
-        '@shared': resolve(appRoot, '../../libs/shared/src/index.ts'),
-        '@shared/*': resolve(appRoot, '../../libs/shared/src'),
+        '@core': resolve(appRoot, '../../libs/core/src/index.ts'),
+        '@core/*': resolve(appRoot, '../../libs/core/src'),
       },
     }),
   ],

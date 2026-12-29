@@ -1,4 +1,5 @@
-import { hello } from '@shared';
+import { hello } from '@core';
+import { describe, expect, test } from 'vitest';
 
 describe('hello tests', () => {
   test('should return "Hello, World!"', () => {

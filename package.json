@@ -13,7 +13,7 @@
     "postinstall": "husky",
     "build": "npm run build --workspaces --if-present",
     "test": "npm run test --workspaces --if-present",
-    "clean": "npm run clean --workspaces --if-present && shx rm -rf node_modules .husky .jest-cache",
+    "clean": "npm run clean --workspaces --if-present && shx rm -rf node_modules .husky",
     "new:cli": "npm run generate -w create-cli-app --",
     "update": "chmod +x ./scripts/update-packages.sh && ./scripts/update-packages.sh"
   },
@@ -21,30 +21,35 @@
     "node": ">=22"
   },
   "dependencies": {
-    "zod": "^4.4.3"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@types/jest": "^30.0.0",
-    "@types/node": "^25.9.1",
-    "esbuild": "^0.28.0",
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^26.6.12",
+    "esbuild": "^0.28.2",
     "esbuild-plugin-alias-path": "^2.0.2",
-    "eslint": "^10.4.0",
-    "eslint-config-prettier": "^10.1.8",
-    "eslint-plugin-prettier": "^5.5.5",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "eslint-plugin-prettier": "^5.5.7",
+    "globals": "^17.15.1",
     "husky": "^9.1.7",
-    "jest": "^30.4.2",
-    "jest-util": "^30.4.1",
-    "lint-staged": "^17.0.5",
+    "lint-staged": "^17.7.1",
+    "npm-check-updates": "^23.1.1",
     "shx": "^0.4.0",
-    "ts-jest": "^29.4.11",
     "ts-node": "^10.9.2",
-    "tsx": "^4.22.3",
-    "typescript": "^6.0.3"
+    "tsx": "^4.23.16",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.79.0",
+    "vitest": "^5.1.2"
   },
   "lint-staged": {
     "*.{ts,tsx}": [
       "npx eslint --max-warnings=0 --no-error-on-unmatched-pattern --fix",
       "npx prettier --write"
     ]
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true,
+    "fsevents@2.3.3": true
   }
 }
