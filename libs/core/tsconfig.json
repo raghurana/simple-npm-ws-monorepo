@@ -4,8 +4,8 @@
   "compilerOptions": {
     "rootDir": ".",
     "emitDeclarationOnly": true,
-    "declarationDir": "auto-type-defs",
-    "tsBuildInfoFile": "auto-type-defs/build.tsbuildinfo",
+    "declarationDir": "node_modules/.cache/tsc",
+    "tsBuildInfoFile": "node_modules/.cache/tsc/build.tsbuildinfo",
     "paths": {
       "@core": ["./src/index.ts"]
     }

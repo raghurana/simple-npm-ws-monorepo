@@ -12,6 +12,7 @@
   "scripts": {
     "postinstall": "husky",
     "build": "npm run build --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
     "test": "npm run test --workspaces --if-present",
     "clean": "npm run clean --workspaces --if-present && shx rm -rf node_modules .husky",
     "new:cli": "npm run generate -w create-cli-app --",

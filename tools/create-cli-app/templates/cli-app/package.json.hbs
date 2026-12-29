@@ -9,6 +9,7 @@
     "clean": "shx rm -rf coverage dist node_modules",
     "prebuild": "tsc -b && npm run clean",
     "build": "tsx esbuild.config.ts",
+    "typecheck": "tsc -b",
     "test": "vitest run --config ../../vitest.config.ts tests/unit --silent",
     "test:watch": "vitest --config ../../vitest.config.ts tests/unit --watch --silent",
     "start": "node --env-file=.env dist/index.js"
